@@ -53,10 +53,10 @@ Miinustakaa pisteet kaavioista, jos niitä ei ole tehty kunnolla tai on ymmärre
 
 #### Projekti
 
-- Projektin koodin pystyy suorittamaan komentoriviltä komennolla `poetry run invoke start`
-- Sovellukselle tulee pystyä generoimaan testikattavuusraportti komennolla `poetry run invoke coverage-report` (html-muotoinen raportti löytyy kansiosta htmlcov) (Jos ei toimi vielä tsekatkaa löytyykö materiaalin ohjeen mukainen määrittely tiedostosta pyproject.toml)
-- Tarkistakaa että src-hakemiston alahakemistoihin on lisätty [ohjeen](/python/viikko3#harjoitusty%C3%B6-1-poetry-projektin-alustaminen) mukaisesti tyhjät \_\_init\_\_.py -tiedostot, jos niitä ei ole coverage ei laske testikattavuutta oikein. Jos tiedostoja ei ole lisätty, ei tarvitse vähentää pisteitä tästä syystä, mutta kirjoittakaa viikkopalautteeseen muistutus lisätä nämä.
-- Sovelluksella on oltava vähintään yksi testi jonka voi suorittaa komennolla `poetry run invoke test`. Testin tulee olla mielekäs, eli sen on testattava jotain ohjelman kannalta merkityksellistä asiaa. Testin tulee mennä läpi.
+- Projektin koodin pystyy suorittamaan komentoriviltä komennolla `uv run invoke start`
+- Sovellukselle tulee pystyä generoimaan testikattavuusraportti komennolla `uv run invoke coverage-report` (html-muotoinen raportti löytyy kansiosta htmlcov) (Jos ei toimi vielä tsekatkaa löytyykö materiaalin ohjeen mukainen määrittely tiedostosta pyproject.toml)
+- Tarkistakaa että src-hakemiston alahakemistoihin on lisätty ohjeistuksen mukaisesti tyhjät \_\_init\_\_.py -tiedostot, jos niitä ei ole coverage ei laske testikattavuutta oikein. Jos tiedostoja ei ole lisätty, ei tarvitse vähentää pisteitä tästä syystä, mutta kirjoittakaa viikkopalautteeseen muistutus lisätä nämä.
+- Sovelluksella on oltava vähintään yksi testi jonka voi suorittaa komennolla `uv run invoke test`. Testin tulee olla mielekäs, eli sen on testattava jotain ohjelman kannalta merkityksellistä asiaa. Testin tulee mennä läpi.
 - Edellytys pisteille suoritettavissa oleva versio, joka toteuttaa ainakin osan jostain viikolla 2 tekemäsi määrittelydokumentin toiminnallisuudesta.
 - Opiskelijan tehtävänannossa ei oltu määritelty pitääkö toiminnallisuuden olla käyttäjälle näkyvää tai olla käyttöliittymä olemassa, joten riittää jos toiminnallisuus on toteutettu nyt kooditasolla ja toimivuus testattu (eli jos on tehnyt “test driven”) niin se riittää tässä vaiheessa
 - Repositorion juuresta löytyy `src`-kansio projektin koodille
@@ -104,7 +104,7 @@ Seuraaville viikoille toiminnallisuuksien täytyy olla käyttäjälle näkyviä 
 #### Projekti
 
 - Pylint configuroitu (0.25p)
-  - Toimii komennolla `poetry run invoke lint`
+  - Toimii komennolla `uv run invoke lint`
 - Pylintin virheitä alle 10 (0.25p)
   - Käyttöliittymän rakentavaa koodia ei tarvitse lintata
 - Tarkistakaa että `src`-hakemiston alahakemistoihin on lisätty [ohjeen](https://ohjelmistotekniikka-hy.github.io/python/coverage) mukaisesti tyhjät \_\_init\_\_.py -tiedostot, jos niitä ei ole coverage ei laske testikattavuutta oikein. Jos tiedostoja ei ole lisätty,  ei tarvitse vähentää pisteitä tästä syystä, mutta kirjoittakaa viikkopalautteeseen muistutus lisätä nämä. Jos jo viime viikolla kehotitte viikkopalautteessa lisäämään nämä tiedostot voi rokottaa pisteistä vaikka 0.15 syystä ettei ole lisätty ohjeen mukaisesti näitä.
@@ -150,7 +150,7 @@ Arvostelussa voi myös käyttää hyödyksi opiskelijoiden viikko-ohjeistusta [v
 
 #### Muuta
 
-- Ohjelma toimii komennolla `poetry run invoke start` (0.5p)
+- Ohjelma toimii komennolla `uv run invoke start` (0.5p)
 - Pylint virheitä alle 5 (0.25p)
 
 #### Ylimääräinen koodikatselmointi
