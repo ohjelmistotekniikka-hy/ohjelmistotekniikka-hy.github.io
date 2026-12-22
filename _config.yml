@@ -10,14 +10,14 @@ repo_branch: 'master'
 title: "Aineopintojen harjoitustyö: ohjelmistotekniikka"
 
 # aikataulut (annetaan muodossa viikonpäivä dd.mm kellonaika)
-wk1dl: "tiistai 17.3. klo 23:59"
-wk2dl: "tiistai 24.3. klo 23:59"
-wk3dl: "tiistai 31.3. klo 23:59"
-wk4dl: "tiistai 14.4. klo 23:59"
-wk5dl: "tiistai 21.4. klo 23:59"
-wk6dl: "tiistai 28.4. klo 23:59"
-finaldl: "sunnuntai 10.5. klo 23:59"
-code_review_start_date: "perjantaina 24.4."
+wk1dl: "tiistai 23.3. klo 23:59"
+wk2dl: "tiistai 6.4. klo 23:59"
+wk3dl: "tiistai 13.4. klo 23:59"
+wk4dl: "tiistai 20.4. klo 23:59"
+wk5dl: "tiistai 27.4. klo 23:59"
+wk6dl: "tiistai 4.5. klo 23:59"
+finaldl: "sunnuntai 16.5. klo 23:59"
+code_review_start_date: "torstaina 29.4."
 
 # ohjausajat
 # - Maanantaisin klo 14-16  [zoom](https://helsinki.zoom.us/j/68570587158?pwd=TFhwUXBucExZeVNJZnRydE8yWkNFdz09)
@@ -30,16 +30,16 @@ times:
 #- time: "To klo 14.30 - 16.30 luokassa BK107"
 #- time: "Pe klo 12 - 14 luokassa BK107"
 
-lecture_time: 'ma 9.3.2026 klo 10.15–11.45'
-lecture_link: 'https://github.com/ohjelmistotekniikka-hy/ohjelmistotekniikka-hy.github.io/tree/master/luennot/2026-kevat'
-lecture_slides_link: 'https://ohjelmistotekniikka-hy.github.io/luennot/2026-kevat/ohtealoitusluentok26.pdf'
+lecture_time: 'ma 15.3.2027 klo 10.15–11.45'
+lecture_link: 'https://github.com/ohjelmistotekniikka-hy/ohjelmistotekniikka-hy.github.io/tree/master/luennot/2027-kevat'
+lecture_slides_link: 'https://ohjelmistotekniikka-hy.github.io/luennot/2027-kevat/ohtealoitusluentok27.pdf'
 lecture_recording_link: 'https://moodle.helsinki.fi/course/view.php?id=77005'
 #'https://moodle.helsinki.fi/mod/lti/view.php?id=3510005'
 
 # seuraava kurssikerta muodossa syksyllä/keväällä [vuosi].
 # esimerkki syksyllä 2021
 # käytetään muun muassa "ei voi jatkaa seuraavalla kurssilla (syksyllä 2021)"
-next_course: 'keväällä 2027'
+next_course: 'keväällä 2028'
 
 labtool_link: 'https://study.cs.helsinki.fi/labtool/courses/TKT20018.2026.K.K.1'
 
@@ -48,10 +48,10 @@ python_reference_app_url: 'https://github.com/ohjelmistotekniikka-hy/python-todo
 java_reference_app_url: 'https://github.com/mluukkai/OtmTodoApp'
 
 # Moodle-alue
-moodle_link: 'https://moodle.helsinki.fi/course/view.php?id=77005'
+moodle_link: 'https://moodle.helsinki.fi/course/view.php?id=82371'
 
 # Norpan palaute
-norppa_link: 'https://norppa.helsinki.fi/targets/95025004/feedback'
+norppa_link: 'https://norppa.helsinki.fi/targets/120695617/feedback'
 
 # Minimiversiot
 python_version: '3.14'
